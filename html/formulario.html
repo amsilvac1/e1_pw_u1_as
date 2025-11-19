@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/formulario.css" />
+    <script src="../js/formulario.js"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <header></header>
+    <section>
+      <div class="formulario">
+        <div class="for2">
+          <form action="">
+            <label for=""> <strong>Nombre</strong></label>
+            <input type="text" id="nombre" />
+            <label for=""><strong>Apellido</strong></label>
+            <input type="text" id="apellido" />
+          </form>
+        </div>
+        <button id="btnAgregar" onclick="agregar()">
+          <strong>Agregar</strong>
+        </button>
+      </div>
+      <div>
+        <div class="tablep">
+          <table border="1px" class="table">
+            <thead>
+              <tr>
+                <th>Nombre</th>
+                <th>Apellido</th>
+              </tr>
+            </thead>
+            <tbody id="tablaBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
